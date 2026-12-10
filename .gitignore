@@ -34,3 +34,24 @@ Thumbs.db
 
 # Ignore package manager directories
 node_modules/
+
+
+# Compiled Python cache — forbidden to commit (PI 2026-12-10; wlp style)
+*.pyc
+*.pyo
+
+# TOP RULE (PI t68u/t69u/t80u): root-level underscore dirs are local-only
+# SoT: agents/sop/hc.any-agent.local-underscore-paths.sop.md
+# Do NOT use recursive _* (breaks __init__.py). Do NOT ignore ztrash/.
+/_*/
+/_tmp/
+/_logs/
+
+# agent scratch + temp logs (legacy names until gone; live = _tmp/_logs)
+# SoT: agents/sop/hc.any-agent.repo-scripts-tmp.sop.md
+tmp/
+logs/
+[0-9A-Za-z]tmp/
+[0-9A-Za-z]logs/
+[0-9A-Za-z][0-9A-Za-z]tmp/
+[0-9A-Za-z][0-9A-Za-z]logs/
